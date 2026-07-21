@@ -1,0 +1,10 @@
+.env
+backend/.env
+backend/.venv/
+__pycache__/
+*.py[cod]
+frontend/node_modules/
+frontend/dist/
+.vite/
+backend/server*.log
+frontend/vite*.log
